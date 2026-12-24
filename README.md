@@ -4,7 +4,7 @@
 
 **📖 [在线阅读](https://electricitysheep.github.io/dsh-handbook/) · 📄 [下载 PDF](https://github.com/Electricitysheep/dsh-handbook/releases) · ⭐ [点 Star 支持](https://github.com/Electricitysheep/dsh-handbook/stargazers)**
 
-*· 15 章手册 · 195 帖社区响应 · 280+ Stars**
+*· 15 章手册 · 195 帖社区响应 · 1,000+ Stars**
 
 <p align="center">
   <img src="./docs/assets/banner.svg" alt="dsh-handbook banner" width="720"/>
@@ -80,7 +80,7 @@ dsh --profile headless "你好，请用一句话介绍自己"
 
 发布两天，很幸运得到了这些反馈：
 
-- ⭐ **280+ Stars**——对一份刚发布的教程来说远超预期，感谢大家认可
+- ⭐ **1,000+ Stars**——对一份刚发布的教程来说远超预期，感谢大家认可
 - 💬 **官方库 195 帖回应**——我们持续在[讨论区](https://github.com/deepseek-ai/deepseek-harness/discussions)和大家一起踩坑、排障、交流
 - 🧠 **FAQ 里的 39 条问题大多来自真实提问**——社区问什么，我们沉淀什么（#380/#817/#1052…）
 - 📦 已向 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 提交收录 PR（[#33](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/33)，待合并）；阮一峰周刊自荐已提交
